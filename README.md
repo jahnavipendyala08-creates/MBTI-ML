@@ -1,5 +1,6 @@
 # MBTI Personality Prediction Using Machine Learning
 
+App Link : https://mbti-ml-4sga9nynoczhgkouxfaklm.streamlit.app/
 ## Project Overview
 This project predicts a user's MBTI (Myers-Briggs Type Indicator) personality type based on their written text using Natural Language Processing (NLP) and Machine Learning.
 
@@ -51,6 +52,8 @@ The model analyses text patterns and predicts one of the 16 MBTI personality typ
 - Experiment with additional machine learning algorithms.
 - Improve prediction performance across minority classes.
 - Explore more advanced NLP techniques.
+
+<img width="889" height="383" alt="image" src="https://github.com/user-attachments/assets/046b1b30-b67b-4393-a944-7cba14d1baa9" />
 
 ## Disclaimer
 MBTI predictions are experimental and should not be considered a scientifically validated personality assessment.
